@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Plan Lekcji</string>
+    <string name="timetable_title">Plan lekcji</string>
+    <string name="timetable_subtitle">4A ● 2 Grupa</string>
+    <string name="login_subtitle">Zaloguj się, aby zobaczyć plan</string>
+    <string name="login_label">Login</string>
+    <string name="password_label">Hasło</string>
+    <string name="password_show">Pokaż hasło</string>
+    <string name="password_hide">Ukryj hasło</string>
+    <string name="login_action">Zaloguj się</string>
+    <string name="login_required_fields">Wypełnij wszystkie pola</string>
+    <string name="generic_error">Wystąpił nieoczekiwany bląd</string>
+    <string name="network_error">Brak polączenia z internetem</string>
+    <string name="timeout_error">Przekroczono czas oczekiwania na odpowiedz</string>
+    <string name="timetable_load_error">Nie udalo sie załadować planu</string>
+    <string name="retry_action">Spróbuj ponownie</string>
+    <string name="logout_action">Wyloguj</string>
+    <string name="empty_day_title">Brak lekcji</string>
+    <string name="empty_day_subtitle">Ten dzień jest wolny!</string>
+    <string name="room_missing">Brak</string>
+    <string name="day_short_monday">Pon</string>
+    <string name="day_short_tuesday">Wt</string>
+    <string name="day_short_wednesday">Śr</string>
+    <string name="day_short_thursday">Czw</string>
+    <string name="day_short_friday">Pt</string>
+    <string name="day_full_monday">Poniedziałek</string>
+    <string name="day_full_tuesday">Wtorek</string>
+    <string name="day_full_wednesday">Środa</string>
+    <string name="day_full_thursday">Czwartek</string>
+    <string name="day_full_friday">Piątek</string>
+</resources>
